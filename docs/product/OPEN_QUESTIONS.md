@@ -50,7 +50,7 @@ These are areas where `DECISION_REGISTER.md` fixes the direction but the package
 | ID | Question | Status |
 |---|---|---|
 | Q-012 | Which of five landing-page creative directions (Gallery Minimal, Narrative Unfold, Meaning Constellation, Luminous Atelier, Veiled Reveal) should set the visual direction? | ANSWERED — see log below |
-| Q-013 | The chosen and runner-up mockups used a live interactive "pick traits / Art World → composition assembles" demo embedded in the hero. Should this become an actual Phase 3 product feature (a real, lightweight public demo before the Co-Author Session), or was it only a presentation device for this creative round, with the real hero staying static? This is a scope question, not a visual one, and needs separate founder approval before Phase 1/3 planning treats it as in-scope. | OPEN |
+| Q-013 | The chosen and runner-up mockups used a live interactive "pick traits / Art World → composition assembles" demo embedded in the hero. Should this become an actual product feature? | ANSWERED — see log below |
 
 ## Resolution log
 
@@ -68,4 +68,6 @@ Founder decision: build the Atelier Review feature (UI, checkout, admin review q
 
 Founder reviewed five exploratory landing-page mockups (two deliberately on-palette, three deliberately off-palette per founder's explicit permission to deviate) and chose **Luminous Atelier**: light, warm, jewellery-house elegance — ivory/warm paper, brass/gold, deep emerald, warm charcoal-brown text; Instrument Serif (display) + Plus Jakarta Sans (UI). Confirmed binding. `DECISION_REGISTER.md` D-039–D-041 and `03_BRAND_CONTENT_DESIGN_SYSTEM.md` §6 updated accordingly; this supersedes the original "Contemporary Gallery" ivory/charcoal/oxide palette and the unnamed serif/sans placeholder. Logo direction (§7 of the brand doc) and layout rules (§6 Layout) are unchanged.
 
-Q-013 (whether the interactive hero demo becomes a real Phase 3 feature) is raised but not yet answered — see table above.
+### 2026-12-06 — Q-013 (interactive hero demo as a real feature)
+
+Founder decision: yes, build it as a real public feature. Recorded as `DECISION_REGISTER.md` D-044 and added to `04_MVP_SCOPE_AND_ROADMAP.md` §2, `05_UX_USER_FLOWS_AND_COPY.md` Flow 0, `06_FUNCTIONAL_REQUIREMENTS_AND_ACCEPTANCE.md` FR-PUB-004, and `13_IMPLEMENTATION_PHASES.md` Phase 1 scope. Placed in Phase 1 rather than Phase 3 because it is illustrative-only: generic client-side composition, no Anthropic/Recraft call, no visitor data sent to the server. This boundary is binding — it must not be connected to real AI generation without a new, separately approved decision, to protect the D-034 budget ceiling and the cost/abuse controls in `08_TECHNICAL_ARCHITECTURE.md` §16.

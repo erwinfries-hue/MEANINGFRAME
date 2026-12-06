@@ -24,6 +24,7 @@ The MVP must validate:
 - pricing and example project
 - trust, privacy, FAQ and legal pages
 - campaign attribution
+- illustrative interactive hero demo (trait chips and Art World switch rearrange a generic client-side composition; no AI call, no visitor data sent to the server — D-044)
 
 ### Identity and project access
 

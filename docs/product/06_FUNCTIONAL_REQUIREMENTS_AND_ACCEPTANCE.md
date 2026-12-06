@@ -33,6 +33,19 @@ Acceptance:
 - example content cannot be mistaken for a live customer;
 - no unlicensed person or artist reference is used.
 
+### FR-PUB-004 — Interactive hero demo
+
+The home page MUST offer an illustrative, client-side-only interactive demo (D-044) where a visitor toggles trait chips or enters a custom word and switches between the three Art Worlds, causing a generic composition to rearrange.
+
+Acceptance:
+
+- renders and updates with no network request, no AI/vendor call and no authentication;
+- visitor input is never transmitted to the server, stored, or included in analytics payloads;
+- composition is generic/illustrative and never presented as a real or sample customer artwork;
+- usable by keyboard, with visible focus states and `aria-pressed` on every toggle;
+- degrades to a clear static state if JavaScript fails to load, rather than a broken layout;
+- respects `prefers-reduced-motion`.
+
 ## 2. Identity and access
 
 ### FR-AUTH-001 — Passwordless access

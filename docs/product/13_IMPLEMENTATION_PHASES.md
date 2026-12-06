@@ -79,6 +79,7 @@ Build a production-quality application foundation.
 - DE/EN routing;
 - design tokens and brand shell;
 - public pages with approved copy;
+- illustrative client-side hero demo (D-044, FR-PUB-004) — no AI call, no data sent to server;
 - Supabase local/migration structure;
 - passwordless auth;
 - anonymous project claim;

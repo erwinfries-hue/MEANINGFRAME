@@ -50,6 +50,7 @@ The decisions below are approved and must not be reopened or weakened during imp
 | D-041 | Typography | Instrument Serif (editorial display) and Plus Jakarta Sans (UI) (revised 2026-12-06; supersedes the unnamed "editorial serif / modern sans" placeholder) |
 | D-042 | Operational rule | No paid dependency, material recurring cost or scope expansion without explicit approval |
 | D-043 | Build method | Phase-gated Claude Code implementation; Phase 0 only on first run |
+| D-044 | Interactive hero demo | Added 2026-12-06. The landing page home hero includes a real, public, illustrative demo: visitors toggle trait chips (or type a custom word) and switch between the three Art Worlds, and a generic SVG/vector composition rearranges live. It is Phase 1 scope (public page, no auth), client-side only, makes no Anthropic/Recraft call and sends no visitor input to the server; it must never be connected to real AI generation or billed as a preview entitlement, so it cannot create AI cost, abuse surface or a privacy record. It is a marketing device, clearly distinct from the real Co-Author Session, Meaning Map and one-free-preview flow in `13_IMPLEMENTATION_PHASES.md` Phases 2–3 |
 
 ## Product principles that follow from these decisions
 

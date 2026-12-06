@@ -29,6 +29,8 @@ Primary CTA: `Kunstwerk beginnen` / `Begin an artwork`
 
 Secondary CTA: `Beispiel ansehen` / `View an example`
 
+Below the fold, an illustrative interactive demo (D-044) lets the visitor toggle a few trait chips or type a custom word and switch between the three Art Worlds; a generic client-side composition rearranges live. It makes the mechanic "what you tell us becomes the composition" tangible before any commitment, and must remain clearly distinct from the real Co-Author Session: no login, no AI call, no saved data, generic shapes rather than a real artwork.
+
 ### Flow 1 — Project start
 
 Screen 1:
