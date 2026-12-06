@@ -45,6 +45,13 @@ These are areas where `DECISION_REGISTER.md` fixes the direction but the package
 |---|---|---|
 | Q-011 | Confirm the CHF 7,500–10,000 / 8–10 week frame (D-034) is still current, and whether a start date is fixed. | OPEN |
 
+## 5. Visual direction (resolved) and derived feature question
+
+| ID | Question | Status |
+|---|---|---|
+| Q-012 | Which of five landing-page creative directions (Gallery Minimal, Narrative Unfold, Meaning Constellation, Luminous Atelier, Veiled Reveal) should set the visual direction? | ANSWERED — see log below |
+| Q-013 | The chosen and runner-up mockups used a live interactive "pick traits / Art World → composition assembles" demo embedded in the hero. Should this become an actual Phase 3 product feature (a real, lightweight public demo before the Co-Author Session), or was it only a presentation device for this creative round, with the real hero staying static? This is a scope question, not a visual one, and needs separate founder approval before Phase 1/3 planning treats it as in-scope. | OPEN |
+
 ## Resolution log
 
 ### 2026-08-01 — Q-001, Q-003, Q-004
@@ -56,3 +63,9 @@ This does not block Phase 0. Per `FOUNDER_HANDOFF.md` §2, accounts are created 
 ### 2026-08-01 — Q-005 (Atelier Review ownership)
 
 Founder decision: build the Atelier Review feature (UI, checkout, admin review queue) during implementation, but keep it gated off/unsellable until a qualified reviewer is assigned — consistent with `11_COMMERCE_FULFILLMENT_OPERATIONS.md` §1 ("never sell if no qualified reviewer is operationally available"). A feature flag or admin-configured availability toggle should control whether `ATELIER_REVIEW` is purchasable. Reviewer identity remains OPEN and must be resolved before the toggle is switched on; revisit before Phase 4/5 exit and again before Phase 8.
+
+### 2026-12-06 — Q-012 (visual direction)
+
+Founder reviewed five exploratory landing-page mockups (two deliberately on-palette, three deliberately off-palette per founder's explicit permission to deviate) and chose **Luminous Atelier**: light, warm, jewellery-house elegance — ivory/warm paper, brass/gold, deep emerald, warm charcoal-brown text; Instrument Serif (display) + Plus Jakarta Sans (UI). Confirmed binding. `DECISION_REGISTER.md` D-039–D-041 and `03_BRAND_CONTENT_DESIGN_SYSTEM.md` §6 updated accordingly; this supersedes the original "Contemporary Gallery" ivory/charcoal/oxide palette and the unnamed serif/sans placeholder. Logo direction (§7 of the brand doc) and layout rules (§6 Layout) are unchanged.
+
+Q-013 (whether the interactive hero demo becomes a real Phase 3 feature) is raised but not yet answered — see table above.

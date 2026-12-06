@@ -84,32 +84,37 @@ Avoid:
 | Physical product | Signature Edition |
 | Optional human review | Atelier Review |
 
-## 6. Visual direction — Contemporary Gallery
+## 6. Visual direction — Luminous Atelier
+
+Revised 2026-12-06. Selected by the founder from a five-direction creative round (see `OPEN_QUESTIONS.md`); supersedes the original "Contemporary Gallery" palette and typography below. Binding values are recorded in `DECISION_REGISTER.md` D-039–D-041; this section restates them for the design system document.
 
 ### Colour tokens
 
-| Token | Suggested value | Use |
+| Token | Value | Use |
 |---|---|---|
-| Paper | `#F4F0E8` | Main background |
-| Warm White | `#FBF9F4` | Cards and modal surfaces |
-| Charcoal | `#252321` | Primary text |
-| Stone | `#716B63` | Secondary text |
-| Oxide | `#9B4A3C` | Primary accent and selected states |
-| Copper | `#B67855` | Restrained secondary accent |
-| Sage | `#778174` | Success and calm confirmation |
-| Line | `#D8D0C5` | Borders and dividers |
+| Ivory | `#FAF6EE` | Main background |
+| Warm Paper | `#F3ECE0` | Secondary surfaces, subtle fills |
+| Card White | `#FFFFFF` | Cards and modal surfaces |
+| Text | `#3B332B` | Primary text (warm charcoal-brown, not pure black) |
+| Muted | `#8A7F6E` | Secondary text |
+| Brass | `#B99356` | Primary accent and selected states |
+| Brass Deep | `#9C7A42` | Hover/active state for Brass |
+| Emerald | `#2E4A3C` | Primary CTA and dark surfaces |
+| Emerald Soft | `#4C6B5A` | Emerald hover state; success/calm confirmation |
+| Blush | `#E7CFC3` | Restrained warm secondary accent |
+| Line | `#E6DCC8` | Borders and dividers |
 | Error | `#A33B36` | Error state only |
 
 All colour combinations must pass WCAG 2.2 AA for normal text.
 
 ### Typography
 
-- Editorial display serif: a legally embeddable variable font such as Cormorant Garamond, Fraunces or a verified equivalent.
-- UI sans: Inter, Geist or a verified equivalent.
+- Editorial display serif: Instrument Serif.
+- UI sans: Plus Jakarta Sans.
 - Do not use a thin serif for body text.
 - Minimum body size: 16 px.
 
-Claude Code must verify current font licences and performance before pinning a choice.
+Claude Code must verify current font licences and performance before pinning the exact loaded weights/variants.
 
 ### Layout
 

@@ -45,9 +45,9 @@ The decisions below are approved and must not be reopened or weakened during imp
 | D-036 | Payments | Stripe |
 | D-037 | Text intelligence | Claude via native Anthropic API with structured outputs |
 | D-038 | Image engine | Recraft for raster and native vector generation, behind a replaceable adapter |
-| D-039 | Visual direction | Contemporary Gallery |
-| D-040 | Palette | Warm ivory/paper, deep charcoal, restrained oxide red/warm copper |
-| D-041 | Typography | Editorial serif for emotion and art; modern sans serif for UI |
+| D-039 | Visual direction | Luminous Atelier — light, warm, jewellery-house elegance (revised 2026-12-06; supersedes the original "Contemporary Gallery" placeholder label, selected from a five-direction creative round, see `OPEN_QUESTIONS.md`) |
+| D-040 | Palette | Ivory `#FAF6EE`, warm paper `#F3ECE0`, card white `#FFFFFF`, brass/gold `#B99356` (deep `#9C7A42`), deep emerald `#2E4A3C` (soft `#4C6B5A`), blush `#E7CFC3`, warm charcoal-brown text `#3B332B`, muted stone `#8A7F6E`, line `#E6DCC8` (revised 2026-12-06; supersedes the original ivory/charcoal/oxide palette) |
+| D-041 | Typography | Instrument Serif (editorial display) and Plus Jakarta Sans (UI) (revised 2026-12-06; supersedes the unnamed "editorial serif / modern sans" placeholder) |
 | D-042 | Operational rule | No paid dependency, material recurring cost or scope expansion without explicit approval |
 | D-043 | Build method | Phase-gated Claude Code implementation; Phase 0 only on first run |
 
